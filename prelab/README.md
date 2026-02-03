@@ -5,11 +5,27 @@
 ### Truth Table
 
 Insert your truth table here
+| A   | B   | C   | D   | Y |
+|-----|-----|-----|-----|---|
+| 0   | 0   | 0   | 0   | x |
+| 0   | 0   | 0   | 1   | 1 |
+| 0   | 0   | 1   | 0   | 0 |
+| 0   | 0   | 1   | 1   | 1 |
+| 0   | 1   | 0   | 0   | 0 |
+| 0   | 1   | 0   | 1   | 1 |
+| 0   | 1   | 1   | 0   | 0 |
+| 0   | 1   | 1   | 1   | 1 |
+| 1   | 0   | 0   | 0   | 1 |
+| 1   | 0   | 0   | 1   | 0 |
+| 1   | 0   | 1   | 0   | 1 |
+| 1   | 0   | 1   | 1   | 0 |
+| 1   | 1   | 0   | 0   | 1 |
+| ... | ... | ... | ... | x |
 
 ### Boolean Equation
 
 $$
-Y = ?
+Y = A'D + AD'
 $$
 
 ### Digital Simulations
@@ -27,3 +43,8 @@ You may also wish to run test cases.  The first two rows of the truth table have
 3. Push to GitHub
 4. Submit to Gradescope
 5. Verify submission
+
+
+
+
+Documentation: None
